@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday, MOHUA!</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <audio id="bg-music" src="https://cdn.pixabay.com/audio/2022/07/26/audio_125b7dc1a2.mp3" loop></audio>
+</head>
+<body>
+  <div class="cover" id="cover">
+    <div class="cover-text">Tap to open 💖</div>
+  </div>
+  <div class="main-content" id="main-content" style="display:none;">
+    <div class="tree-container">
+      <!-- SVG Tree with heart leaves -->
+      <svg viewBox="0 0 400 400" class="tree-svg">
+        <ellipse cx="200" cy="320" rx="60" ry="20" fill="#88633A"/>
+        <rect x="180" y="200" width="40" height="120" rx="20" fill="#88633A"/>
+        <!-- Heart leaves -->
+        <g>
+          <path d="M200 200
+            C230 180, 260 220, 200 260
+            C140 220, 170 180, 200 200
+            Z" fill="#ff6f91"/>
+          <path d="M150 170
+            C160 150, 180 180, 150 200
+            C120 180, 140 150, 150 170
+            Z" fill="#ffb6b9"/>
+          <path d="M250 170
+            C260 150, 280 180, 250 200
+            C220 180, 240 150, 250 170
+            Z" fill="#ffb6b9"/>
+          <path d="M170 120
+            C180 105, 200 130, 170 150
+            C140 130, 160 105, 170 120
+            Z" fill="#f7cac9"/>
+          <path d="M230 120
+            C240 105, 260 130, 230 150
+            C200 130, 220 105, 230 120
+            Z" fill="#f7cac9"/>
+        </g>
+      </svg>
+    </div>
+    <div class="note">
+      <h2>Happy Birthday, <span style="color:#ff6f91;">''MOHUA!'' 🎉</span></h2>
+      <p>Aajke pura din tumi shine korba, kintu amar din ta toh ar complete hoy ni karon tumi amar kache na 😌💖.<br>
+      Hope tumi ajke amon shundor hasba, jemon amar mon roj tumi dekhe happy hoy 💫.<br>
+      Wanna make this day even more special… maybe with a lil surprise from me? 😉</p>
+    </div>
+  </div>
+  <script>
+    const cover = document.getElementById('cover');
+    const mainContent = document.getElementById('main-content');
+    const music = document.getElementById('bg-music');
+
+    cover.addEventListener('click', function() {
+      cover.style.display = 'none';
+      mainContent.style.display = 'block';
+      music.play();
+    });
+  </script>
+</body>
+</html>
